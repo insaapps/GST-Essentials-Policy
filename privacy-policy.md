@@ -1,6 +1,6 @@
 # Privacy Policy for GST Essentials
 
-**Effective Date:** October 5, 2025
+**Effective Date:** February 3, 2026
 
 GST Essentials does not collect, store, or share any personal information from users.
 
